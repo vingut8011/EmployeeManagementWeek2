@@ -1,0 +1,14 @@
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\bin\Debug\net9.0\EmployeeManagementWeek2.exe
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\bin\Debug\net9.0\EmployeeManagementWeek2.deps.json
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\bin\Debug\net9.0\EmployeeManagementWeek2.runtimeconfig.json
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\bin\Debug\net9.0\EmployeeManagementWeek2.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\bin\Debug\net9.0\EmployeeManagementWeek2.pdb
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.AssemblyInfoInputs.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.AssemblyInfo.cs
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.csproj.CoreCompileInputs.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\refint\EmployeeManagementWeek2.dll
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.pdb
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\EmployeeManagementWeek2.genruntimeconfig.cache
+C:\Users\iaasi\OneDrive\Documents\EmployeeManagementWeek2\obj\Debug\net9.0\ref\EmployeeManagementWeek2.dll
